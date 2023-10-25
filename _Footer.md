@@ -34,7 +34,7 @@ We would like to thank the following people who contributed to this project:
 
 ## 📝 License
 
-This project is under license. See the file [LICENSE](LICENSE) for more details.
+This project is under license. See the file [LICENSE](https://github.com/brain-facens/FieldVision-AI/blob/main/LICENCE) for more details.
 
 ---
 
