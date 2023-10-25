@@ -9,8 +9,8 @@ the results obtained.
 
 Wiki summary:
 
-[1. Getting Started with FieldVision AI](https://github.com/brain-facens/FieldVision-AI/wiki/1.-Getting-Started-with-FieldVision-AI)
+> [1. Getting Started with FieldVision AI](https://github.com/brain-facens/FieldVision-AI/wiki/1.-Getting-Started-with-FieldVision-AI)
 
-[2. FieldVision API](https://github.com/brain-facens/FieldVision-AI/wiki/2.-FieldVision-API)
+> [2. FieldVision API](https://github.com/brain-facens/FieldVision-AI/wiki/2.-FieldVision-API)
 
-[3. utils](https://github.com/brain-facens/FieldVision-AI/wiki/3.-utils)
+> [3. utils](https://github.com/brain-facens/FieldVision-AI/wiki/3.-utils)
