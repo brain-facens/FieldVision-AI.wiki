@@ -37,3 +37,5 @@ We would like to thank the following people who contributed to this project:
 This project is under license. See the file [LICENSE](LICENSE) for more details.
 
 ---
+
+Developed by: BRAIN - Brazilian Artificial Inteligence Nucleus
